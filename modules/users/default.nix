@@ -1,4 +1,4 @@
-{pkgs,  ... }: {
+{pkgs, ...}: {
   users.users.matteo = {
     isNormalUser = true;
     home = "/home/matteo";
@@ -7,9 +7,9 @@
     extraGroups = [
       "wheel"
       "networkmanager"
+      "docker"
     ];
 
-    
     shell = pkgs.fish;
   };
 }

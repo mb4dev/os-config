@@ -1,5 +1,6 @@
 {pkgs, ...}: {
   home.packages = with pkgs; [
+    flatpak
     eza
     bat
     fd
@@ -7,5 +8,8 @@
     lazygit
     ruff
     alejandra
+
+    direnv
+    devenv
   ];
 }
