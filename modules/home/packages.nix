@@ -12,5 +12,6 @@
 
     direnv
     devenv
+    distrobox
   ];
 }
