@@ -13,5 +13,6 @@
     direnv
     devenv
     distrobox
+    kdePackages.kcalc
   ];
 }
